@@ -1,9 +1,21 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme (light mode). -->
     <style name="Base.Theme.VinayakKaTower" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">#FF5D4037</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorSecondary">#FFFFAB40</item>
+        <item name="android:statusBarColor">#FF4E342E</item>
+        <item name="android:navigationBarColor">#FF4E342E</item>
     </style>
 
     <style name="Theme.VinayakKaTower" parent="Base.Theme.VinayakKaTower" />
+
+    <!-- Difficulty toggle button style -->
+    <style name="DifficultyButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:textColor">@color/diff_btn_text</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/diff_btn_bg</item>
+    </style>
 </resources>

@@ -1,3 +1,20 @@
 <resources>
     <string name="app_name">VinayakKaTower</string>
+    <string name="app_title">🗼 Tower of Hanoi</string>
+
+    <!-- Difficulty labels -->
+    <string name="easy_label">Easy (3)</string>
+    <string name="medium_label">Medium (4)</string>
+    <string name="hard_label">Hard (5)</string>
+
+    <!-- Buttons -->
+    <string name="restart">🔄 Restart</string>
+    <string name="auto_solve">🤖 Auto Solve</string>
+    <string name="play_again">Play Again</string>
+    <string name="change_difficulty">Change Level</string>
+
+    <!-- Win screen -->
+    <string name="congratulations">Congratulations!</string>
+    <string name="win_message">You solved it in %1$d moves!\nMinimum possible: %2$d moves</string>
+    <string name="win_perfect">🌟 PERFECT! You used the minimum moves!</string>
 </resources>

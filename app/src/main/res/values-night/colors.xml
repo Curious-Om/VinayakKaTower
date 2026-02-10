@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode colour overrides -->
+    <color name="background">#FF212121</color>
+    <color name="title_color">#FFBCAAA4</color>
+    <color name="info_text">#FFB0BEC5</color>
+
+    <color name="btn_restart">#FF388E3C</color>
+    <color name="btn_auto">#FF1565C0</color>
+
+    <color name="diff_btn_bg">#FF424242</color>
+    <color name="diff_btn_selected">#FFFF8F00</color>
+    <color name="diff_btn_text">#FFE0E0E0</color>
+</resources>

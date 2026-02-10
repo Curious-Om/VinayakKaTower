@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Basic colours -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- App theme colours (light mode) -->
+    <color name="background">#FFF5F5F5</color>
+    <color name="title_color">#FF5D4037</color>
+    <color name="info_text">#FF616161</color>
+
+    <!-- Button colours -->
+    <color name="btn_restart">#FF43A047</color>
+    <color name="btn_auto">#FF1E88E5</color>
+
+    <!-- Difficulty button colours -->
+    <color name="diff_btn_bg">#FFE0E0E0</color>
+    <color name="diff_btn_selected">#FFFFAB40</color>
+    <color name="diff_btn_text">#FF424242</color>
 </resources>
